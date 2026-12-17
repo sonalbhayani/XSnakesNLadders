@@ -104,16 +104,21 @@ function App() {
   return (
     <div className="bg-gray-400 flex place-items-center justify-center w-full h-[100vh]">
       <div className="game-container rounded">
-        <h1>Snakes & Ladders</h1>
+        <h1>Snake & Ladders</h1>
 
         <p className="rules">
           Exact 100 is required to win. Land on a ladder to climb up, a snake to slide down.
         </p>
 
-        <div className="game-info">
-          <h3>Turn: {gameOver ? `P${winner}` : `P${turn}`}</h3>
-          <h3>Dice: {dice || "-"}</h3>
+      <div className="game-info">
+        <h3>Turn: P{turn}</h3>
+        <h3>Dice: {dice || "-"}</h3>
+
+        <div className="player-info">
+          <span className="player p1">P1</span>
+          <span className="player p2">P2</span>
         </div>
+      </div>
 
         <div className="board">
           {boardNumbers.map((number) => {
