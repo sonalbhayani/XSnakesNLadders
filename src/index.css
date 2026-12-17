@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+.game-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.game-container h1 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.rules {
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  border: 2px solid #333;
+}
+
+.cell {
+  position: relative;
+  aspect-ratio: 1;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+.cell:nth-child(even) {
+  background-color: #e0f2fe;
+}
+
+.cell.ladder {
+  background-color: #dcfce7;
+}
+
+.cell.snake {
+  background-color: #fee2e2;
+}
+
+.cell-number {
+  position: absolute;
+  top: 4px;
+  left: 5px;
+  font-weight: bold;
+}
+
+.special {
+  font-size: 11px;
+}
+
+.players {
+  position: absolute;
+  bottom: 3px;
+  display: flex;
+  gap: 3px;
+}
+
+.player {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.player.p1 {
+  background-color: #2563eb;
+}
+
+.player.p2 {
+  background-color: #dc2626;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.game-controls button {
+  padding: 11px 25px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.game-controls button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.game-controls .reset-btn {
+  background-color: #64748b;
+}
+
+.winner-message {
+  margin-top: 20px;
+  color: #16a34a;
+}
+
+.winner-message p {
+  color: #dc2626;
+}
+
+@media (max-width: 500px) {
+  .game-container {
+    padding: 8px;
+  }
+
+  .cell {
+    font-size: 10px;
+  }
+
+  .special {
+    font-size: 8px;
+  }
+
+  .player {
+    width: 16px;
+    height: 16px;
+    font-size: 8px;
+  }
+
+  .game-info h3 {
+    font-size: 14px;
+  }
+}
